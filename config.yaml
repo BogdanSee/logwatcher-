@@ -1,0 +1,21 @@
+# LogWatcher configuration file
+
+log_paths:
+  - ./sample_logs/app.log
+
+thresholds:
+  errors_per_5min: 5
+  warnings_per_hour: 10
+
+alerts:
+  slack_webhook: ""
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    port: 587
+    sender: "alerts@example.com"
+    recipient: "admin@example.com"
+
+report:
+  format: html
+  output_dir: ./reports/

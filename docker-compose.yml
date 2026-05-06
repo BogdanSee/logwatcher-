@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  logwatcher:
+    build: .
+    container_name: logwatcher
+    volumes:
+      - ./sample_logs:/app/sample_logs
+      - ./reports:/app/reports
